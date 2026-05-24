@@ -2,6 +2,7 @@ import { defineConfig } from 'vite';
 
 export default defineConfig({
   root: '.',
+  base: '/world-explorer/',
   publicDir: 'public',
   build: {
     outDir: 'dist',
