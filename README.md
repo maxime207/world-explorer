@@ -277,6 +277,12 @@ docs: README schrijven
 
 ---
 
+## 🤖 Gebruik van AI
+
+Tijdens de ontwikkeling van dit project heb ik AI ingezet als ondersteunend hulpmiddel bij het brainstormen, het opzoeken van mogelijke oplossingen en het genereren van codevoorbeelden. De voorgestelde output werd telkens gecontroleerd, getest en geëvalueerd voordat onderdelen werden opgenomen in het uiteindelijke project. Waar nodig heb ik de gegenereerde oplossingen aangepast en verdiept om de werking ervan beter te begrijpen en correct toe te passen.
+
+---
+
 ## 👨‍💻 Gemaakt door
 
 Maxime De Koster — Advanced Web — EHB
